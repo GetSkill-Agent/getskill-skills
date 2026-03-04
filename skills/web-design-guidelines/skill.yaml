@@ -1,0 +1,11 @@
+id: web-design-guidelines
+name: Web Design Guidelines Review
+description: Review UI code for Web Interface Guidelines compliance and accessibility
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - ui
+  - accessibility
+  - design
+  - web
+  - review
