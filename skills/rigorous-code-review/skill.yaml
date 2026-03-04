@@ -1,0 +1,11 @@
+id: rigorous-code-review
+name: Rigorous Code Review
+description: Strict code review with Grill, Proof, and Elegant Redo modes
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - code-review
+  - quality
+  - testing
+  - verification
+  - refactoring

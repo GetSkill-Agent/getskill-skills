@@ -1,0 +1,10 @@
+id: weekly-status-report
+name: Weekly Status Report
+description: Generate weekly dev status reports from git history and project artifacts
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - reporting
+  - git
+  - project-management
+  - team

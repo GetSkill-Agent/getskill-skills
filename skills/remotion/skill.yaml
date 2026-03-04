@@ -1,0 +1,11 @@
+id: remotion
+name: Remotion Best Practices
+description: Domain knowledge for creating videos with Remotion (React video framework)
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - remotion
+  - video
+  - react
+  - animation
+  - media
