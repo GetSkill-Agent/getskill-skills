@@ -1,3 +1,16 @@
+---
+name: Code Review
+description: Systematic code review process for quality, security, and maintainability
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep
+tags:
+  - code-review
+  - quality
+  - security
+  - best-practices
+---
+
 # Code Review
 
 > Systematic code review process for quality, security, and maintainability.

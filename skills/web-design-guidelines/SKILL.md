@@ -1,3 +1,17 @@
+---
+name: Web Design Guidelines Review
+description: Review UI code for Web Interface Guidelines compliance and accessibility
+version: 1.0.0
+author: anthropic-howard
+allowed-tools: Read, Glob, Grep
+tags:
+  - ui
+  - accessibility
+  - design
+  - web
+  - review
+---
+
 # Web Design Guidelines Review
 
 > Review UI code for compliance with Web Interface Guidelines. Fetches latest rules from source and checks files.

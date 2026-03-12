@@ -1,3 +1,15 @@
+---
+name: Explaining Code
+description: Explain code with diagrams and analogies to make complex logic intuitive
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - education
+  - documentation
+  - onboarding
+  - code-understanding
+---
+
 # Explaining Code
 
 > Explain code with visual diagrams and real-world analogies to make complex logic intuitive.

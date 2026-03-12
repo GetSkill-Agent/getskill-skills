@@ -1,3 +1,16 @@
+---
+name: Typefully Publish
+description: Create drafts and schedule posts to X, LinkedIn, Threads via Typefully API
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - social-media
+  - publishing
+  - typefully
+  - automation
+  - content
+---
+
 # Typefully Publish
 
 > Create drafts, schedule posts, and publish to X, LinkedIn, Threads, and Bluesky via the Typefully API.

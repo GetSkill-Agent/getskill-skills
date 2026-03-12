@@ -1,6 +1,18 @@
 ---
 name: receiving-code-review
-description: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation
+description: >
+  Use when receiving code review feedback, before implementing suggestions,
+  especially if feedback seems unclear or technically questionable - requires
+  technical rigor and verification, not performative agreement or blind
+  implementation
+version: 1.0.0
+author: antigravity-awesome-skills
+allowed-tools: Read, Glob, Grep
+tags:
+  - code-review
+  - feedback
+  - collaboration
+  - quality
 ---
 
 # Code Review Reception

@@ -1,3 +1,17 @@
+---
+name: Rigorous Code Review
+description: Strict code review with Grill, Proof, and Elegant Redo modes
+version: 1.0.0
+author: anthropic-howard
+allowed-tools: Read, Glob, Grep
+tags:
+  - code-review
+  - quality
+  - testing
+  - verification
+  - refactoring
+---
+
 # Rigorous Code Review
 
 > Strict code review with three modes: Grill (interrogation), Proof (verification), and Elegant Redo (refactoring). Goes beyond checklists.

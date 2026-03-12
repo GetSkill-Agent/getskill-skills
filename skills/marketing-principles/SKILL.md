@@ -1,3 +1,19 @@
+---
+name: Marketing Principles
+description: >
+  Marketing strategy framework with 22 concepts for positioning, copywriting,
+  and conversion
+version: 1.0.0
+author: anthropic-howard
+allowed-tools: Read, Write, Edit
+tags:
+  - marketing
+  - copywriting
+  - landing-page
+  - strategy
+  - conversion
+---
+
 # Marketing Principles
 
 > Marketing strategy framework based on The Personal MBA (Josh Kaufman). Three-stage approach with 22 core concepts and practical checklists.

@@ -1,3 +1,18 @@
+---
+name: Jest Unit Test
+description: Write unit tests with Jest including mocking, assertions, and test organization
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep, Bash
+tags:
+  - jest
+  - testing
+  - unit-test
+  - mocking
+  - typescript
+  - tdd
+---
+
 # Jest Unit Test
 
 > Write reliable unit tests with Jest.

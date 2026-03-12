@@ -1,3 +1,16 @@
+---
+name: Error Debugging
+description: Systematic approach to debugging errors in any codebase
+version: 1.0.0
+author: getskill
+tags:
+  - debugging
+  - error-handling
+  - troubleshooting
+  - javascript
+  - typescript
+---
+
 # Error Debugging
 
 > Systematic approach to debugging errors in any codebase.

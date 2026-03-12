@@ -1,0 +1,9 @@
+id: agency-zk-steward
+name: Zk Steward
+description: Zk Steward agent persona
+version: 1.0.0
+author: agency-agents
+tags:
+- agency-agents
+- agent-persona
+- specialized

@@ -1,6 +1,15 @@
 ---
 name: concise-planning
-description: Use when a user asks for a plan for a coding task, to generate a clear, actionable, and atomic checklist.
+description: >
+  Use when a user asks for a plan for a coding task, to generate a clear,
+  actionable, and atomic checklist.
+version: 1.0.0
+author: antigravity-awesome-skills
+tags:
+  - planning
+  - checklists
+  - tasks
+  - workflow
 ---
 
 # Concise Planning

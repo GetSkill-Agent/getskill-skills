@@ -1,3 +1,15 @@
+---
+name: Skills Audit
+description: Inventory all Claude Code skills and find overlap, verbosity, and token waste
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - claude-code
+  - optimization
+  - meta
+  - skills
+---
+
 # Skills Audit
 
 > Inventory and optimize all installed Claude Code skills. Finds overlap, verbosity, and token waste.

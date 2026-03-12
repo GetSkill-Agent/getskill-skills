@@ -1,3 +1,19 @@
+---
+name: Prisma CRUD
+description: >
+  Database CRUD operations with Prisma ORM including queries, relations, and
+  transactions
+version: 1.0.0
+author: getskill
+tags:
+  - prisma
+  - database
+  - crud
+  - typescript
+  - orm
+  - sql
+---
+
 # Prisma CRUD
 
 > Database operations with Prisma ORM.
