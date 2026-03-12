@@ -219,7 +219,7 @@ Specialized AI agent personas from [agency-agents](https://github.com/msitarzews
 - [agency-app-store-optimizer](skills/agency-app-store-optimizer) - ASO
 - [agency-carousel-growth-engine](skills/agency-carousel-growth-engine) - Carousel content
 - [agency-xiaohongshu-specialist](skills/agency-xiaohongshu-specialist) - Xiaohongshu/RED
-- [agency-wechat-official-account](skills/agency-wechat-official-account) - WeChat OA
+- [agency-wechat-official-account-manager](skills/agency-wechat-official-account-manager) - WeChat OA
 - [agency-bilibili-content-strategist](skills/agency-bilibili-content-strategist) - Bilibili
 - [agency-baidu-seo-specialist](skills/agency-baidu-seo-specialist) - Baidu SEO
 - [agency-zhihu-strategist](skills/agency-zhihu-strategist) - Zhihu strategy
