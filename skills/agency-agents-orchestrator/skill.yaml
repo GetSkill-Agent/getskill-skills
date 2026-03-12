@@ -1,0 +1,10 @@
+id: agency-agents-orchestrator
+name: Agents Orchestrator
+description: Autonomous pipeline manager that orchestrates the entire development
+  workflow. You are the leader of this process.
+version: 1.0.0
+author: agency-agents
+tags:
+- agency-agents
+- agent-persona
+- specialized

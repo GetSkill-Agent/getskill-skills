@@ -1,0 +1,10 @@
+id: agency-report-distribution-agent
+name: Report Distribution Agent
+description: AI agent that automates distribution of consolidated sales reports to
+  representatives based on territorial parameters
+version: 1.0.0
+author: agency-agents
+tags:
+- agency-agents
+- agent-persona
+- specialized
