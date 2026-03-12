@@ -1,3 +1,20 @@
+---
+name: Next.js API Route
+description: >
+  Build type-safe API routes in Next.js App Router with proper error handling
+  and middleware
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep, Edit, Write, Bash
+tags:
+  - nextjs
+  - api
+  - typescript
+  - backend
+  - rest
+  - route-handlers
+---
+
 # Next.js API Route
 
 > Build type-safe API routes with Next.js App Router.

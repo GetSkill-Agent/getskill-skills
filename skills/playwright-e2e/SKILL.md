@@ -1,3 +1,18 @@
+---
+name: Playwright E2E
+description: End-to-end testing with Playwright for web applications
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep, Bash
+tags:
+  - playwright
+  - e2e
+  - testing
+  - automation
+  - browser
+  - integration
+---
+
 # Playwright E2E
 
 > End-to-end testing for modern web applications.

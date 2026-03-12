@@ -1,7 +1,16 @@
 ---
 name: plan-writing
-description: Structured task planning with clear breakdowns, dependencies, and verification criteria. Use when implementing features, refactoring, or any multi-step work.
+description: >
+  Structured task planning with clear breakdowns, dependencies, and verification
+  criteria. Use when implementing features, refactoring, or any multi-step work.
+version: 1.0.0
+author: antigravity-awesome-skills
 allowed-tools: Read, Glob, Grep
+tags:
+  - planning
+  - tasks
+  - workflow
+  - organization
 ---
 
 # Plan Writing

@@ -1,3 +1,16 @@
+---
+name: README Generator
+description: Create professional, comprehensive README files for any project
+version: 1.0.0
+author: getskill
+tags:
+  - readme
+  - documentation
+  - markdown
+  - github
+  - docs
+---
+
 # README Generator
 
 > Create professional, comprehensive README files for any project.

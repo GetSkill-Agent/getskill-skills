@@ -1,3 +1,18 @@
+---
+name: Reflect
+description: >
+  Extract learnings from work sessions into skills, memory, and workflow
+  improvements
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - claude-code
+  - meta
+  - learning
+  - workflow
+  - self-improvement
+---
+
 # Reflect
 
 > Post-conversation analysis to extract actionable improvements from completed work sessions.

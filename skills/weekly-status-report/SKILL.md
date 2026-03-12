@@ -1,3 +1,16 @@
+---
+name: Weekly Status Report
+description: Generate weekly dev status reports from git history and project artifacts
+version: 1.0.0
+author: anthropic-howard
+allowed-tools: Read, Glob, Grep
+tags:
+  - reporting
+  - git
+  - project-management
+  - team
+---
+
 # Weekly Status Report
 
 > Generate weekly development status reports from git history and project artifacts.

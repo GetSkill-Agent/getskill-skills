@@ -1,3 +1,20 @@
+---
+name: React Component
+description: >
+  Build reusable React components with TypeScript, proper hooks usage, and
+  composition patterns
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep, Edit, Write, Bash
+tags:
+  - react
+  - typescript
+  - components
+  - hooks
+  - frontend
+  - composition
+---
+
 # React Component
 
 > Build reusable, type-safe React components with proper patterns.

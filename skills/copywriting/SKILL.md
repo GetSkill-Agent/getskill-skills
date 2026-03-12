@@ -1,3 +1,19 @@
+---
+name: Copywriting
+description: >
+  Professional copywriting skill. Headlines, CTAs, landing pages, and persuasive
+  writing techniques.
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Write, Edit
+tags:
+  - copywriting
+  - marketing
+  - writing
+  - content
+  - conversion
+---
+
 # Copywriting
 
 > Professional copywriting for headlines, CTAs, landing pages, and persuasive content.

@@ -1,7 +1,18 @@
 ---
 name: lint-and-validate
-description: "Automatic quality control, linting, and static analysis procedures. Use after every code modification to ensure syntax correctness and project standards. Triggers onKeywords: lint, format, check, validate, types, static analysis."
+description: >
+  Automatic quality control, linting, and static analysis procedures. Use after
+  every code modification to ensure syntax correctness and project standards.
+  Triggers onKeywords: lint, format, check, validate, types, static analysis.
+version: 1.0.0
+author: antigravity-awesome-skills
 allowed-tools: Read, Glob, Grep, Bash
+tags:
+  - linting
+  - validation
+  - quality
+  - static-analysis
+  - testing
 ---
 
 # Lint and Validate Skill

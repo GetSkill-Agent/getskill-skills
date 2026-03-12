@@ -1,3 +1,17 @@
+---
+name: React Form Validation
+description: Build forms with client-side validation using React Hook Form and Zod
+version: 1.0.0
+author: getskill
+tags:
+  - react
+  - form
+  - validation
+  - zod
+  - react-hook-form
+  - typescript
+---
+
 # React Form Validation
 
 > Build forms with client-side validation using React Hook Form and Zod.

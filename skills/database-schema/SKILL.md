@@ -1,3 +1,16 @@
+---
+name: Database Schema Design
+description: Design efficient, scalable database schemas for applications
+version: 1.0.0
+author: getskill
+tags:
+  - database
+  - sql
+  - prisma
+  - schema
+  - postgresql
+---
+
 # Database Schema Design
 
 > Design efficient, scalable database schemas for applications.

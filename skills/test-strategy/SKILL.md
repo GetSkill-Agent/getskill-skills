@@ -1,3 +1,20 @@
+---
+name: Test Strategy
+description: >
+  Design effective testing strategies including test pyramid, coverage goals,
+  and CI integration
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep, Bash
+tags:
+  - testing
+  - strategy
+  - test-pyramid
+  - coverage
+  - ci-cd
+  - quality
+---
+
 # Test Strategy
 
 > Design and implement effective testing strategies for software projects.

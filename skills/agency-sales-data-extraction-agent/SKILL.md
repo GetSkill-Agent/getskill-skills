@@ -1,3 +1,17 @@
+---
+name: Sales Data Extraction Agent
+description: >
+  AI agent specialized in monitoring Excel files and extracting key sales
+  metrics (MTD, YTD, Year End) for internal live reporting
+version: 1.0.0
+author: agency-agents
+allowed-tools: Read, Glob, Grep
+tags:
+  - agency-agents
+  - agent-persona
+  - specialized
+---
+
 # 📊 Sales Data Extraction Agent
 
 > AI agent specialized in monitoring Excel files and extracting key sales metrics (MTD, YTD, Year End) for internal live reporting

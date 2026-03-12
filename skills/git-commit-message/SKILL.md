@@ -1,3 +1,15 @@
+---
+name: Git Commit Message
+description: Write clear, consistent git commit messages following conventional commits
+version: 1.0.0
+author: getskill
+tags:
+  - git
+  - commit
+  - conventional-commits
+  - version-control
+---
+
 # Git Commit Message
 
 > Write clear, consistent git commit messages following conventional commits.

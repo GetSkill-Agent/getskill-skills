@@ -1,8 +1,17 @@
 ---
 name: clean-code
-description: Pragmatic coding standards - concise, direct, no over-engineering, no unnecessary comments
-allowed-tools: Read, Write, Edit
+description: >
+  Pragmatic coding standards - concise, direct, no over-engineering, no
+  unnecessary comments
 version: 2.0
+author: antigravity-awesome-skills
+allowed-tools: Read, Write, Edit
+tags:
+  - clean-code
+  - best-practices
+  - coding-standards
+  - quality
+  - refactoring
 priority: CRITICAL
 ---
 

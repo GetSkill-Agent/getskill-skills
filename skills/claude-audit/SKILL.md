@@ -1,3 +1,17 @@
+---
+name: CLAUDE.md Audit
+description: >
+  Scan and optimize CLAUDE.md files across projects for redundancy and token
+  savings
+version: 1.0.0
+author: anthropic-howard
+tags:
+  - claude-code
+  - optimization
+  - project-config
+  - meta
+---
+
 # CLAUDE.md Audit
 
 > Scan and optimize CLAUDE.md files across all projects. Finds redundancy, verbosity, stale content, and misplaced knowledge.

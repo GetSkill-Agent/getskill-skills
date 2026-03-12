@@ -1,10 +1,19 @@
 ---
 name: brainstorming
 description: >
- Use this skill before any creative or constructive work
- (features, components, architecture, behavior changes, or functionality).
- This skill transforms vague ideas into validated designs through
- disciplined, incremental reasoning and collaboration.
+  Use this skill before any creative or constructive work (features, components,
+  architecture, behavior changes, or functionality). This skill transforms vague
+  ideas into validated designs through disciplined, incremental reasoning and
+  collaboration.
+version: 1.0.0
+author: antigravity-awesome-skills
+allowed-tools: Read, Glob, Grep
+tags:
+  - planning
+  - design
+  - brainstorming
+  - architecture
+  - validation
 ---
 
 # Brainstorming Ideas Into Designs

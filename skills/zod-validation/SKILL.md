@@ -1,3 +1,17 @@
+---
+name: Zod Validation
+description: Type-safe schema validation with Zod for forms, APIs, and runtime data
+version: 1.0.0
+author: getskill
+tags:
+  - zod
+  - validation
+  - typescript
+  - schema
+  - type-safety
+  - forms
+---
+
 # Zod Validation
 
 > Type-safe schema validation with automatic TypeScript inference.

@@ -1,3 +1,17 @@
+---
+name: Data Consolidation Agent
+description: >
+  AI agent that consolidates extracted sales data into live reporting dashboards
+  with territory, rep, and pipeline summaries
+version: 1.0.0
+author: agency-agents
+allowed-tools: Read, Glob, Grep
+tags:
+  - agency-agents
+  - agent-persona
+  - specialized
+---
+
 # 🗄️ Data Consolidation Agent
 
 > AI agent that consolidates extracted sales data into live reporting dashboards with territory, rep, and pipeline summaries

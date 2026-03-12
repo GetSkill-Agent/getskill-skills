@@ -1,3 +1,18 @@
+---
+name: React Testing Library
+description: Test React components with user-centric queries and interactions
+version: 1.0.0
+author: getskill
+allowed-tools: Read, Glob, Grep, Bash
+tags:
+  - react
+  - testing
+  - testing-library
+  - components
+  - accessibility
+  - typescript
+---
+
 # React Testing Library
 
 > Test React components the way users interact with them.
